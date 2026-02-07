@@ -3,13 +3,13 @@
 欢迎使用 **Auto-Feed Refactor**！这是一个专为 PT (Private Tracker) 爱好者设计的自动化脚本，旨在通过模块化的架构，提供极致的转载与发布效率。
 
 > [!NOTE]
-> 本 Wiki 记录了重构版（v4.x）的现状及其与旧版（v3.x）的功能集成情况。
+> 本 Wiki 记录了重构版（v3.x）的现状及其与旧版（v2.x）的功能集成情况。
 
 ---
 
 ## 快速入口
 - 安装脚本：
-  - dev（随 `dev` 分支自动更新）：https://github.com/Gawain12/auto_feed_js/releases/download/dev/auto_feed.user.js
+  - dev（随 `refactor-dev` 分支自动更新）：https://github.com/Gawain12/auto_feed_js/releases/download/dev/auto_feed.user.js
   - stable（打 tag `v*` 后）：https://github.com/Gawain12/auto_feed_js/releases/latest/download/auto_feed.user.js
 - 核心入口：`src/main.ts`
 - 站点适配（PT 语义：Tracker）：`src/trackers/`
